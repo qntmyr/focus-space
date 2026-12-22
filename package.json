@@ -14,7 +14,7 @@
     "@types/turndown": "^5.0.5",
     "playwright": "^1.49.1",
     "typescript": "^5.6.3",
-    "vite": "^6.0.7"
+    "vite": "^6.4.6"
   },
   "dependencies": {
     "@tiptap/core": "^3.32.0",
